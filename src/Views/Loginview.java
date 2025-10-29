@@ -71,7 +71,7 @@ public class Loginview extends javax.swing.JFrame {
 
         btn_enter.setFont(new java.awt.Font("Tahoma", 0, 18)); // NOI18N
         btn_enter.setText("Ingresar");
-        btn_enter.setCursor(new java.awt.Cursor(java.awt.Cursor.HAND_CURSOR));
+        btn_enter.setCursor(new java.awt.Cursor(java.awt.Cursor.DEFAULT_CURSOR));
         jPanel1.add(btn_enter, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 280, 100, 35));
 
         getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(440, 0, 490, 420));
